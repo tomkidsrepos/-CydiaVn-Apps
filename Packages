@@ -1,0 +1,1985 @@
+Package: com.aerialx.ishshit
+Version: 1.1.5
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 5819
+Filename: ./ishshit_1.1.5.deb
+Size: 504736
+MD5sum: 521cd08605f9a56e22a43162336d4b80
+SHA1: 483d75c0e28927badd49dcbfedcc7558c7428187
+SHA256: 70dfbae3d86ba53d2902db7b86d882da39a5878f647a89f459c25791570546b7
+Section: Utilities
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ishshitData
+Description: Easily backup firmware SHSH blobs!
+Author: Aaron Lindsay <aaron@aaronlindsay.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ishshitData
+Dev: aerialx
+Icon: file:///Applications/iSHSHit.app/Icon.png
+Name: iSHSHit
+
+Package: com.appvn
+Version: 5.1.7
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: firmware (>= 6.1), vn.gsm.appsync70plus
+Conflicts: com.appvn82, vn.gsm.appvnios7, vn.gsm.appvnios8, us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, ppsync, vn.gsm.appsync50plus, com.heaveniphone.appsync70plus, net.angelxwind.appsyncunified, com.linusyang.appinst, com.hackyouriphone.appsyncunified, com.insanelyi.appsyncunified, com.xarold.appsyncunified, vn.gsm.appsync82
+Replaces: com.appvn82, vn.gsm.appvnios7, vn.gsm.appvnios8, us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, ppsync, vn.gsm.appsync50plus, com.heaveniphone.appsync70plus, net.angelxwind.appsyncunified, com.linusyang.appinst, com.hackyouriphone.appsyncunified, com.insanelyi.appsyncunified, com.xarold.appsyncunified, vn.gsm.appsync82
+Filename: ./appvn_5.1.7.deb
+Size: 37064420
+MD5sum: fa3a17e13e91f0fab09a4032898ee8cb
+SHA1: e3abd7bbec01d84af6c61ddfc34e9b70e0849b33
+SHA256: 49f453ab572d5e96d0d62f76b83790f1e80a9efcc8aa5ec12df361be00e5051e
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Kho tải ứng dụng, nhạc chuông, hình nền, ebook lớn nhất Việt Nam cho iDevices.
+Author: Cydia.vn <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t5528/
+Icon: file:///Applications/Appvn.app/AppIcon57x57.png
+Name: Appvn iOS 6, 7, 8, 9
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: com.appvnios5
+Version: 4.4.2a
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: firmware (>= 5.0), firmware (<< 6.0), vn.gsm.appsync70plus
+Conflicts: vn.gsm.appvnios7, vn.gsm.appvnios8, us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, ppsync, vn.gsm.appsync50plus, com.heaveniphone.appsync70plus, net.angelxwind.appsyncunified, com.linusyang.appinst, com.hackyouriphone.appsyncunified, com.insanelyi.appsyncunified, com.xarold.appsyncunified
+Replaces: vn.gsm.appvnios7, vn.gsm.appvnios8, us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, ppsync, vn.gsm.appsync50plus, com.heaveniphone.appsync70plus, net.angelxwind.appsyncunified, com.linusyang.appinst, com.hackyouriphone.appsyncunified, com.insanelyi.appsyncunified, com.xarold.appsyncunified
+Filename: ./appvnios5_4.4.2a.deb
+Size: 27418060
+MD5sum: 9e79fbbb378d20669553ed047cb791ab
+SHA1: 7436d9b9076ece3f07d50f02c574f5907e04d9ef
+SHA256: 7c51d4008862dbf6aef585a401df8621d83e22d037ab7292732a14fa41cdb70a
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Appvn phiên bản cho iOS 5 - kho tải lớn nhất Việt Nam.
+Author: Cydia.vn <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t15/
+Icon: file:///Applications/Appvn.app/AppIcon57x57.png
+Name: Appvn iOS 5
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: com.iXtension.MobileLog
+Version: 3.1.1
+Architecture: iphoneos-arm
+Maintainer: iXtension k.s.
+Depends: mobilesubstrate
+Filename: ./MobileLog.3.1.1.deb
+Size: 192940
+MD5sum: 03418e1d8712ce8290c9629398fc7a79
+SHA1: ca09aeca8ee5ab70750d249be2bfe494574ea801
+SHA256: bf657a7e34ae5e3209d7bd92382c526d34ab6a55ec301c1194e5475b48c90efc
+Section: Utilities
+Homepage: http://www.ixtension.com
+Description: Recent Call And Sms manager for iPhone. Attention: This release works on firmware 3.0 and above.
+Author: iXtension k.s.
+Name: MobileLog
+
+Package: com.my3g
+Version: 4.8.1
+Architecture: iphoneos-arm
+Essential: no
+Maintainer: See Above
+Depends: mobilesubstrate, openssl
+Conflicts: com.crashx.unrestrictor3g
+Filename: ./my3g_4.8.1.deb
+Size: 254468
+MD5sum: 363311cf63f408d89cd506a57f8f7142
+SHA1: 2b7eba4391db9234a1a83693b95cc0ca8d4e1260
+SHA256: 8b823c122f482b8b0550f6b60bfbc32f7c058a348cf1a9dcf5d7fc1ce8c4f90c
+Section: System
+Priority: standard
+Homepage: http://support.intelliborn.com/index.php?option=com_kb&appName=My3G
+Description: Now iOS4 compatible with FACETIME! My3G: Take back your 3G!  My3G makes Apps believe that they are on WiFi instead of 3G.  With My3G, you can now watch HiDef YouTube videos, use Skype/Fring/Other VOIP apps over the 3G network!
+ Features:
+ - Facetime over 3G !!!
+ - In-App popup request to enable/never ask for My3G to be enabled for that app
+ - In-App indicator when My3G changes the network from 3G to WiFi
+ - Ability to select which apps are My3G enabled and not.
+ - Default Apps - no configuration for the most popular apps!
+ - SBSettings Toggle! You can temporarily enable My3G for all apps or toggle back using your defined Apps list
+Tag: cydia::commercial
+Depiction: http://depictions.intelliborn.com/my3g.php
+Name: My3G
+Publisher: Intelliborn
+Sponsor: ModMyi.com <http://modmyi.com/forums/index.php?styleid=31>
+Support: http://support.rockyourphone.com
+
+Package: com.xsellize.ibluetooth
+Version: 1.0.8
+Architecture: iphoneos-arm
+Maintainer: xSellize <repo@xsellize.com>
+Filename: ./iBluetooth3.0.deb
+Size: 287428
+MD5sum: ee3e82c119de71f292f368f59e2c5a09
+SHA1: 189ada249623f706e81b22818dd1fcc0029212ec
+SHA256: 8709f816b7ba5d967685171ee0c5c20f9cf563d32e89049096a924d4f630890c
+Section: X Apps
+Priority: optional
+Description: first application for transfer files via Bluetooth
+Name: iBluetooth3.0
+
+Package: gsm.videorec3.full
+Version: 3.1.0.1
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Filename: ./VideoRecorderFull3.0.deb
+Size: 561980
+MD5sum: 64557642b521177c8ffb136b57963fa8
+SHA1: c5b7ed13cab74377bb495afcb77c38d1440acda9
+SHA256: b4bc4e017334c774dfdb5782f789b9ba37f356d51a62364251ac8db2ea6de323
+Section: !GSMVN For OS3.0
+Description: iPhone Video Recorder for 3.0
+Author: DreamCatcher <support@iphonevideorecorder.com>
+Depiction: http://iphone.gsm.vn/moreinfo/videorec3.html
+Name: Video Recorder For 3.0
+Sponsr: GSMVN Team <support@gsm.vn>
+
+Package: iphone.gsm.lpd
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Filename: ./LPD.deb
+Size: 738708
+MD5sum: 34aa7da00f045b23a20413bf491000f8
+SHA1: 14482a9ad79c35cd6d9323f1d54b9b4f62ea19fb
+SHA256: aeca59995ce1db7906a2c6eaabf796306bf7c127ce7b9cb271fb74ee42a32909
+Section: !GSMVN-Apps
+Description: Xem ngày tốt xấu, hướng xuất hành...
+ Các tính năng chính của chương trình:
+  Giao diện đồ hoạ (khá giống với giao diện Lịch Phù Đổng trên PPC)
+  Xem Lịch Âm / Dương theo tháng
+  Hỗ trợ các thao tác nhanh (swipe)
+  Danh ngôn, Lời hay ý đẹp
+  Bổ sung hình ảnh dành cho ngày Tết Nguyên Đán
+ Các tính năng sẽ bổ sung trong phiên bản kế tiếp:
+  Nhịp sinh học
+  Sao tốt, sao xấu
+  Hướng xuất hành
+  Giờ Hoàng Đạo
+  Tuổi xung với ngày
+ Tính năng mới:
+  Thêm hộp thoại chọn ngày nhanh
+  Thêm thông tin giờ tốt, giờ xấu
+  Chọn hướng xuất hành
+  Cải tiến giao diện ngày tết  & một số hiệu ứng text shadow
+  Cải tiến tốc độ xử lý
+Author: Kawaguchi
+Name: Lịch Phù Đổng
+Sponsr: GSMVN Team <support@gsm.vn>
+
+Package: net.ispazio.isutra
+Version: 1.1.1
+Architecture: iphoneos-arm
+Maintainer: iSpazio.net <ispazio@gmail.com>
+Filename: ./iSutra.deb
+Size: 3355264
+MD5sum: dcedb0db77b45db4a60ff747d524982d
+SHA1: ae48d1799df62d09889a90ca297b9a9a9cd11c1c
+SHA256: b05dbb1ec7266f6c7c6ac22919d30ebf0cd9376bfd06051ffa3c36aaaac0540d
+Section: Entertainment
+Homepage: http://www.installerepo.com/ispazio/isutra
+Description: Kamasutra is an ancient Indian book about human sexual behavior. iSutra it's a unique Kamasutra teaching manual, without adult contents and for teaching purpose.
+Author: Alfredo Delli Bovi <alfredo.dellibovi@gmail.com>
+Icon: file:///Applications/iSutra.app/Icon.png
+Name: iSutra
+
+Package: vn.gsm.allboxed
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 224
+Depends: firmware (>= 5.0), mobilesubstrate, com.rpetrich.rocketbootstrap
+Filename: ./allboxed_v1.1.0.deb
+Size: 57742
+MD5sum: 186ad63829e6a7ef98f973e57504bf05
+SHA1: bb41c613e813d6d1f3f0af2bc1f0014984f6a846
+SHA256: 51b16f6a2add1c10c003a8ba0997cc6b95c4b11c01a5fe7cd0308dddd2ae6ff9
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: upload any system file with Box app
+Author: Andrea Silvi
+Depiction: http://cydia.vn/depic/t5811/
+Name: AllBoxed
+
+Package: vn.gsm.androidloader
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Depends: gsmicon, mobilesubstrate, libhide
+Filename: ./androidloader_1.2.1.deb
+Size: 79652
+MD5sum: f7d0415091df7eeb79542c0968510bd3
+SHA1: 48144e33e15db63f965285827a88123afb7ced60
+SHA256: 581c00e1c45ce289aacc5e64d372248b9fe6c5e59023b2b931b90157dd6b3603
+Section: !GSMVN-Apps
+Homepage: http://cydia.gsm.vn/t1377/
+Description: With a single tap or slide gesture, you are able to launch and view all your applications in one place, Android style, on your iOS device!
+Author: Surenix <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t1377/
+Icon: file:///Library/PreferenceBundles/AndroidLoaderPrefs.bundle/AndroidLoader@2x.png
+Name: AndroidLoader
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339>
+
+Package: vn.gsm.anyring
+Version: 6.45
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 1024
+Depends: gsmicon, mobilesubstrate, org.hacx.hacxdaemon
+Filename: ./ipodringtonerock_v6.45.deb
+Size: 15572734
+MD5sum: c2961e181c80fa83d80aa8ebfbb15b62
+SHA1: eb38cdc6ff64eeb4b06599f747e81e23419ea193
+SHA256: 440ab48cf33e115a61189cede10f5da15bd3d548ce022a0e6194e8c9ad1a3cb0
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Với Anyring bạn có thể dễ dàng set nhạc chuông từ iPod Library.
+Author: AnyRing
+Depiction: http://cydia.vn/depic/t406/
+Icon: file:///Applications/AnyRing.app/icon.png
+Name: AnyRing
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.appanalytics
+Version: 1.1.0-fix
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 2515
+Depends: gsmicon, firmware (>= 4.0), mobilesubstrate, applist
+Filename: ./appanalytics_1.1.0_fix.deb
+Size: 1078582
+MD5sum: 030af829003de13a0b05a9b4e73333a1
+SHA1: 5b1b946ae9009307fc0219709983d1ff2924fdc4
+SHA256: 738b6258d4e63a2303ae9c2c94b8ef10007d9483e9a7e6eafadd38c9897f67d2
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: track & report time spent in apps
+Author: zccapp <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t3116/
+Icon: file:///Applications/AppAnalytics.app/Icon.png
+Name: AppAnalytics
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.appcake
+Version: 2.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Filename: ./AppCake2_2.1.deb
+Size: 1034738
+MD5sum: a691d82a22f1776480e6abf8b8e03508
+SHA1: bfb5e90b76f266782d6cf1b267719db77379a9ca
+SHA256: 91d983ba5c2a7e1e007c9935eae4ea4fa098ce901d20b3dc6c6ae10245baa548
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Ứng dụng giúp cài đặt các IPA trực tiếp trên iPhone!
+Author: hotsjf <support@gsm.vn>
+Icon: file:///Applications/AppCake2.app/Icon.png
+Name: AppCake+
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.appstorevn
+Version: 3.0-6
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Pre-Depends: firmware (>= 3.0), firmware(<< 4.3)
+Depends: gsmicon, appsync | vn.gsm.appsync30 | vn.gsm.appsync31 | vn.gsm.appsync32 | vn.gsm.appsync40plus
+Conflicts: com.heaveniphone.hipstore
+Replaces: com.heaveniphone.hipstore
+Filename: ./appstorevn-3.0-6.deb
+Size: 466394
+MD5sum: bef0fe2d8236499b59e17a7f8878758b
+SHA1: d621fd418b0aeed8e5d14084b6a976c9c96792b4
+SHA256: 722edba75f2244de79cfa8bbdfd4533b1b15059308a33f7786070dd34a320605
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: App Store of Vietnamese - AppStoreVn for iOS << 4.3.
+Author: Cydia.vn <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t4/
+Icon: file:///Applications/appstorevn.app/Icon.png
+Name: AppStoreVn 3.x & 4.x
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.archtodeb
+Version: 1.0
+Architecture: iphoneos-arm
+Installed-Size: 241
+Depends: dpkg, p7zip, unzip, firmware (>= 3.0)
+Filename: ./archtodeb_1.0.deb
+Size: 147474
+MD5sum: 4a107f7c3d036d9d0b6dbff2ae41527b
+SHA1: ce65ecf28acd642d5dd76ab736d5e29770090c49
+SHA256: 64629ba96b2b2e7d64ff9275e3d63716c56597a8875129258c732135b42fb34a
+Section: Tools
+Priority: optional
+Homepage: http://cydia.vn/
+Description: Convert an archive to .deb file!
+Author: Dave1482
+Depiction: http://cydia.vn/depic/t5476/
+Icon: file:///Applications/ArchiveToDeb.app/icon.png
+Name: ArchiveToDeb
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.asianhotspro
+Version: 4.2.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Replaces: com.dotaart.asianhotspro
+Filename: ./asianhotspro_4.2.1.deb
+Size: 2281394
+MD5sum: 03ea3241e0a542ab1b13ee778d3e3563
+SHA1: 7152760525431b6568a382eb30de3a6fd88a28d8
+SHA256: f5d6e9c2963770e62979b0ed602580fe1d45434e680efbdee7fb544ccb9a8376
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Asian Hots fans, we are back!!
+Author: Thieu.Bocap <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t808/
+Icon: file:///Applications/Asian Hots.app/Icon.png
+Name: Asian Hots Pro
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.atimetool
+Version: 1.9.8
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Depends: gsmicon, mobilesubstrate, firmware (>= 3.0), com.understruction.openurl
+Replaces: vn.gsm.ischeduler
+Filename: ./atimetool_1.9.8.deb
+Size: 896966
+MD5sum: b97936d7b87c8676e5201c32564bb56d
+SHA1: 1bb1eeb71c108dec9ba7842aa9dd54fb4db244dd
+SHA256: 6ad2c52417d3648c1c25d9dd11b05b442662e1e646b69c161fe4c5fc2c0d23f6
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: aTimeTool is a must have utility automation tool for every iPhone owner which can be found on every cheap phone but missing in Apple iPhone.
+Author: niufenfen <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t678/
+Icon: file:///Applications/aTimeTool.app/icon.png
+Name: aTimeTool
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.audioexplorer
+Version: 2.4
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: firmware (>= 4.0), applist, co.cocoanuts.gremlin, file
+Filename: ./audioexplorerplus_2.4.deb
+Size: 1146424
+MD5sum: 3de2a499bf356832df9a2d6e0874d570
+SHA1: 0c63db796c024faafec4e3ae9de33b4e50fb3c67
+SHA256: 26a20f3766d211983d4a3acc348568c21c35ec7eeab09f642c5edd04eccd1e7f
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: find & use audio from your device files
+Author: Erik Eisenberg
+Depiction: http://cydia.vn/depic/t4087/
+Icon: file:///Applications/AudioExplorer+.app/Icon.png
+Name: AudioExplorer+
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.audioexplorer
+Version: 2.5.1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: firmware (>= 4.0), applist, com.ouraigua.jodebox, file, com.rpetrich.rocketbootstrap
+Filename: ./audioexplorer_2.5.1.deb
+Size: 1249282
+MD5sum: fe5b6118895c0441fae9613047a89d15
+SHA1: 129a72b30dc658fd501bf87a88044b473f51c68d
+SHA256: ab58b0881a611f7425ae9fcdc5c445cbd81ce6dd6aeb7356b44ab143abdd46b8
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: find & use audio from your device files
+Author: Erik Eisenberg
+Depiction: http://cydia.vn/depic/t4087/
+Icon: file:///Applications/AudioExplorer+.app/Icon.png
+Name: AudioExplorer+
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.avatarsync
+Version: 0.9.14
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: firmware (>= 7.0)
+Filename: ./avatarsync_0.9.14.deb
+Size: 1134450
+MD5sum: b25c5327a0cd8e703bccff87cc3a26cd
+SHA1: 74f67086837660d07ce10e6f480ff39181b4a91a
+SHA256: bbaea382ff7551f995dcf6bcba84e5c0fef95edb33ebb3368ce37f7caa0bd9d9
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: import profile pictures from sources
+Author: Mordred
+Depiction: http://cydia.vn/depic/t5612/
+Icon: file:///Applications/AvatarSync.app/AppIcon29x29@2x.png
+Name: AvatarSync
+
+Package: vn.gsm.batterydetective
+Version: 1.4.0-1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 821
+Depends: gsmicon, mobilesubstrate (>= 0.9.2587-1), firmware (>= 3.0)
+Filename: ./batterydetective_1.4.0-1.deb
+Size: 771320
+MD5sum: b8b4fbbd714307516d0ed4d843a854c0
+SHA1: 1addc122afc1d28f55663e20ecba164585accacb
+SHA256: 531cf9f43b0bc2cb86879d0a6d89c884c1edc0e41c20951adcb58f43f98808e7
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: investigate background apps' battery usage
+Author: Apocolipse
+Depiction: http://cydia.gsm.vn/t684/
+Icon: file:///Applications/BatteryDetective.app/Icon.png
+Name: BatteryDetective
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.batteryloggerplus
+Version: 1.7
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 1728
+Depends: gsmicon, firmware (>= 3.1)
+Filename: ./batteryloggerplus_1.7.deb
+Size: 708754
+MD5sum: 00c233be77da0d7deccd084de1e366fb
+SHA1: 9e5556d4f804db79f68a0785bde9a63aafe8c4c9
+SHA256: a2933812cf5c2f18a8949ed7ca23877a27b706263f9df6822cbafcca33134018
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: track & visualize battery usage levels
+Author: Tijs Zwinkels <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t1258/
+Icon: file:///Applications/BatteryLogger%Pro.app/Icon.png
+Name: BatteryLogger Plus
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.bitesms5
+Version: 5.5
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 9816
+Pre-Depends: dpkg (>= 1.13.25-5)
+Depends: gsmicon, mobilesubstrate (>= 0.9.2587-1)
+Filename: ./bitesmsos4_5.5.deb
+Size: 4274820
+MD5sum: 6b50225850635fccb00e8eb355c83289
+SHA1: dae3c10414cc27f821a547b1d719a3fd1dd81e7e
+SHA256: 55386a94808f77e7fefb1ba37069419dd768a9613f962dd299723805a78c06a6
+Section: !GSMVN-Apps
+Homepage: http://www.bitesms.com/changelog
+Description: Then biteSMS is for you, with lots of extra features like Smileys, Quick Reply, Quick Compose / Quick Call, Privacy, a Character / SMS Counter and much more!
+Author: biteSMS <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t21/
+Icon: file:///Applications/biteSMS.app/bitesms-icon.png
+Name: biteSMS for iOS 3 & 4
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.bitesms6
+Version: 7.5
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 15424
+Pre-Depends: dpkg (>= 1.13.25-5)
+Depends: gsmicon, mobilesubstrate (>= 0.9.2587-1)
+Conflicts: vn.gsm.bitesms, vn.gsm.bitesms8
+Replaces: vn.gsm.bitesms, vn.gsm.bitesms8
+Filename: ./bitesms_7.5.deb
+Size: 7319624
+MD5sum: 92095ef5ebc7835fc7a9668eed40981b
+SHA1: febcdb29ad2c28fa86889dba2ffcbf21892fd3c2
+SHA256: 83a88f8e9f96324bb7e8afcbbe4fe4dbced58edbcfd7521fe2bf8c554ef6211a
+Section: !CydiaVn-Apps
+Homepage: http://www.bitesms.com/changelog
+Description: Frustrated with the built-in Messages app? Want more features? Wish it was much quicker to compose or reply to messages?
+Author: biteSMS <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t2220/
+Icon: file:///Applications/biteSMS.app/icon.png
+Name: biteSMS iOS 5, 6
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.bitesms8
+Version: 8.3
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 11456
+Pre-Depends: dpkg (>= 1.13.25-5)
+Depends: mobilesubstrate (>= 0.9.2587-1)
+Conflicts: vn.gsm.bitesms5, vn.gsm.bitesms6, vn.gsm.bitesms, vn.gsm.bitesms8, vn.gsm.bitesmsadsremove, vn.gsm.bitesmspatch, bitesms
+Filename: ./bitesms_8.3.deb
+Size: 7503696
+MD5sum: 7b47bef35c7dd74f8b31fc80eb8a3118
+SHA1: d9fa3a978b7daba3aa786043012ade0589b72ab2
+SHA256: c72bde50d0fc0dbac47eeec3f881e86152f9f83c850df851d8e783aa73d0545c
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Frustrated with the built-in Messages app? Want more features?
+Author: biteSMS
+Depiction: http://cydia.gsm.vn/t4708/
+Icon: file:///Applications/biteSMS.app/icon.png
+Name: biteSMS
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.blutrol
+Version: 3.5.2-1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 1020
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 4.0), ch.ringwald.btstack (>= 0.8), ch.ringwald.bluetoothcompanion (>= 1.6.2)
+Filename: ./blutrol_3.5.2-1.deb
+Size: 360366
+MD5sum: 0425288a949d538f3ad2c846c37488b1
+SHA1: b16f1d1d62bff71b3c825c57b27c173cefbd3c77
+SHA256: c366f560ec7fea8417fe73224e58aa978460c93121a8343b7bd9eb711a17a6b0
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Control your favorite games with iCade Arcade Cabinet and other controllers
+Author: R. Wetzel, M. Ringwald
+Depiction: http://cydia.vn/depic/t5103/
+Icon: file:///Applications/Blutrol.app/Icon.png
+Name: Blutrol
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.bookshelf
+Version: 2.3-3255
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Filename: ./bookshelf_2.3-3255.deb
+Size: 4268126
+MD5sum: 928049fadd2d98f3b0f2f144395fae66
+SHA1: b1f77ea61d91dff0c34b985e38f1473b0a33e9f3
+SHA256: bf0c219a0a850e6ae306ca393b9d9db713a80c0ca84a7b6a660a9d06b42ec19e
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Chương trình đọc eBooks trên iPhone,
+Author: Thieu.Bocap <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t400/
+Icon: file:///Applications/BookShelf.app/Icon.png
+Name: BookShelf
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.callblocker
+Version: 1.6
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Depends: gsmicon, mobilesubstrate
+Filename: ./callblocker.app_1.6.deb
+Size: 139224
+MD5sum: 35d1f5926ea80d9e9c3adbb84adb94e1
+SHA1: c3347e548e6e1b7f26d2f8d7a9084ff1fec85429
+SHA256: eeecd60ef48e6628dd7fb8b668fc6563dc3c14c54004668dc903b4937e090283
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Reject phone calls hidden. Make a list of numbers that you do
+Author: dmarinov <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t1808/
+Icon: file:///Applications/CallBlocker.app/Icon.png
+Name: Call Blocker
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.callcontroller
+Version: 3.0
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 1121
+Depends: gsmicon, mobilesubstrate, firmware(<< 4.0) | libstatusbar
+Filename: ./callcontroller_3.0.deb
+Size: 888888
+MD5sum: 91d8be0a00f67d9386306337bf62da91
+SHA1: 311a792f44cd9b44de96e7a1cc6d18c2ee122eab
+SHA256: 2742932b18c3eb0d1ff82975cc5f69fcf54fad74cbb63aadee1417d8f389bb04
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Shake to activate Voice Control (3GS exclusive). Enable the single record deletion on MobilePhone's history. Uses the built in accelerometer to control your calls.
+Author: Spektro <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t374/
+Icon: file:///Applications/CallController.app/icon.png
+Name: CallController
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.clearcam
+Version: 1.1.2
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Filename: ./ClearCam.deb
+Size: 624632
+MD5sum: 83d270581d819f2c8c720fb2c4a66b47
+SHA1: 91cce1de0afe0d8d8a5f6f6c6121b9c1c1853c11
+SHA256: 649f1ee642c823ed0b555a68ba03ca1f4806bc55eb04b9ec52700e9d907bb403
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/moreinfo/info.html
+Description: ClearCam là phần mềm chụp ảnh lên tới 4 megapixel, loại bỏ được nhiễu trong quá trình chụp cho hình ảnh sắc nét. Chụp ảnh chất lượng cao nhất trên iPhone. Đã test trên OS3.0!
+Author: Occipital <info@occipital.com>
+Depiction: http://iphone.gsm.vn/moreinfo/clearcam.html
+Icon: file:///Applications/ClearCam.app/Icon.png
+Name: ClearCam
+
+Package: vn.gsm.contactsync
+Version: 3.0.2
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Filename: ./googlecontactsync_3.0.2.deb
+Size: 1810800
+MD5sum: 82eb8df89c23d654871679848f9cc469
+SHA1: 5788df1b2267ab2a9352d3433523abf98394a089
+SHA256: d1babdf8667858e8ab33501ba7e30547a5c2d75de9f609f256c4e8d5224657ee
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Sync contacts to Gmail Accounts!
+Author: UyFanApp <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t824/
+Icon: Icon: file:///Applications/GoogleContactsSync.app/icon.png
+Name: Contacts Sync
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.coverartexplorer
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 2828
+Depends: firmware (>= 5.0)
+Filename: ./coverartexplorer_1.1.deb
+Size: 1158954
+MD5sum: 86af1f564e71ace625911dd62202da47
+SHA1: c69cb738e94e314a5e3589843049d1fd49c3f7ef
+SHA256: 2a37d848983ae48504e3ed79755363a36e3f4d93981226df396bd9f1391414c0
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: choose artwork for albums, artists & songs
+Author: Erik Eisenberg
+Depiction: http://cydia.vn/depic/t5420/
+Icon: file:///Applications/CoverArtExplorer.app/Icon.png
+Name: CoverArtExplorer
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.cryptic
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 2113
+Depends: gsmicon
+Filename: ./cryptic_1.2.deb
+Size: 1229864
+MD5sum: e8720d4aae2c0987e8f44283239317da
+SHA1: 42f5d17141f00ace8550da689fcc13d02b4a2816
+SHA256: 98db59fd480e4b237c14254e13de2826f9e04f9d54c60b97e258b85625e6929b
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Cryptic++ is a encrypter and decrypter for Cryptographic functions.
+Author: Tristan Pajtler
+Depiction: http://cydia.gsm.vn/t1967/
+Icon: file:///Applications/Cryptic++.app/Icon.png
+Name: Cryptic++
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.cycorder
+Version: 0.9-6
+Architecture: iphoneos-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Filename: ./Cycorder.0.9-6.deb
+Size: 792790
+MD5sum: bbe57da90d54d83da1c6a4f25114d682
+SHA1: ee86f441c61c77e303fcaf1593708ccf1418a1f9
+SHA256: a7fc85666a879f16cfeabd6e9313293feb03238098961f1b1480ea235c8944e1
+Section: !GSMVN-Apps
+Priority: optional
+Homepage: http://www.cycorder.com/
+Description: Chương trình quay video cho iPhone 2G/3G!
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+Depiction: http://iphone.gsm.vn/moreinfo/cycorder.php
+Icon: file:///Applications/Cycorder.app/icon.png
+Name: Cycorder
+
+Package: vn.gsm.cydialer
+Version: 0.9.34
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: gsmicon, mobilesubstrate (>= 0.9.3005-1), cydget (>= 0.9.3090), cy+model.iphone | cy+model.ipod
+Filename: ./cydialer_0.9.34.deb
+Size: 26276
+MD5sum: cace7138fd76e755c9cc9089f0c28d1d
+SHA1: ce430695624d979b96ab2bd1fdc8fe98e79a8cd6
+SHA256: f2777c66c693f5a52ec9a670842879cc30c585618a6818043aef88c38ee2578a
+Section: !GSMVN-Apps
+Priority: optional
+Homepage: http://cydia.vn/
+Description: dial favorites from lock using coverflow
+Author: Jay Freeman (saurik)
+Depiction: http://cydia.gsm.vn/t508/
+Name: CyDialer
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.displayrecorder
+Version: 1.3.19
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 2464
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2), libactivator (>= 1.9.1), gdata-objectivec-client | firmware (>= 7.0), firmware (>= 3), openssl, firmware (<< 9.9), com.rpetrich.rocketbootstrap (>= 1.0.1) | firmware (<< 7.0), com.a3tweaks.flipswitch (>= 1.0.5)
+Filename: ./displayrecorder_v1.3.19.deb
+Size: 910720
+MD5sum: 48e23550da96476b5d9c15338b74375c
+SHA1: 8192679916bb9642182ebce7df2258d5ef62fd3e
+SHA256: 06451280912fca6738f79ee7d163d44e38cee2bfb185ce9306279e28cea86a90
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Record the display in real-time, send to camera roll, web interface, ProTapper-style touch circles and Activator integration
+Author: Ryan Petrich <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t971/
+Name: Display Recorder
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.displayrecorder
+Version: 1.3.20K
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 2464
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2), libactivator (>= 1.9.1), gdata-objectivec-client | firmware (>= 7.0), firmware (>= 3), openssl, firmware (<< 9.9), com.rpetrich.rocketbootstrap (>= 1.0.1) | firmware (<< 7.0), com.a3tweaks.flipswitch (>= 1.0.5)
+Filename: ./displayrecorder_1.3.20K.deb
+Size: 914032
+MD5sum: a7fc80f27c726500b5c0ea36f4c3e97f
+SHA1: c910e71e4f82537e29b3377b9a8e94f176056599
+SHA256: 96a5e0dff5496f627fb2c4094fedb34814fb415f0b63084d78312330320bf447
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Record the display in real-time, send to camera roll, web interface, ProTapper-style touch circles and Activator integration
+Author: Ryan Petrich <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t971/
+Name: Display Recorder
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.diywallpaper
+Version: 1.4
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: firmware (>= 7.0), tw.hiraku.proceduralwploader, mobilesubstrate (>= 0.9.5000)
+Filename: ./diywallpaper_1.4.deb
+Size: 3084710
+MD5sum: 066b32d0d0f0808ea434a6848d2f9c95
+SHA1: cf7f7cc19ad3e380dc4f6310d5fa772777f3e126
+SHA256: 59d4295fec5d00b07f8203f7b211ab218ff9cf28502db78d06896aaac9a0f7e9
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: create your own live wallpaper
+Author: Arlen
+Depiction: http://cydia.vn/depic/t5613/
+Icon: file:///Applications/DIYWallpaper.app/AppIcon29x29@2x.png
+Name: DIYWallpaper
+
+Package: vn.gsm.dock
+Version: 2.2.9-2k
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 3.0), preferenceloader
+Conflicts: app.weiphone.clezz.dock, com.clezz.dock-beta
+Replaces: app.weiphone.clezz.dock, com.clezz.dock-beta
+Filename: ./dock_2.2.9-2k.deb
+Size: 1485638
+MD5sum: 4f3045c5e64d024d617a50b427b7e27f
+SHA1: 111326872e46277fe08bb798bdc5a7d16073f60a
+SHA256: 4d0675fc0ee78918ed810174b32ca2a7a3f8aa8aafdc589e3f02686476393f9f
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Shortcuts, app switcher & multi-tasking management for iOS.
+Author: Ma Jun <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t617/
+Icon: file:///Applications/Dock.app/Icon.png
+Name: Dock
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.dock
+Version: 2.2.9-3k
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 3.0), preferenceloader
+Conflicts: app.weiphone.clezz.dock, com.clezz.dock-beta
+Replaces: app.weiphone.clezz.dock, com.clezz.dock-beta
+Filename: ./dock_2.2.9-3k.deb
+Size: 1488116
+MD5sum: 0842760b4eaae1d827f097d83c489665
+SHA1: 9df81163e3a7e2e089bc5b8bee46ac725a076b51
+SHA256: c9b5e4121916c67b98c0e84460c6fe72d148c378e8ecdfb5f56b3244976c7057
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: Shortcuts, app switcher & multi-tasking management for iOS.
+Author: Ma Jun <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t617/
+Icon: file:///Applications/Dock.app/Icon.png
+Name: Dock
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.dreamboard
+Version: 1.1.4
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Depends: gsmicon, mobilesubstrate, wget, coreutils
+Filename: ./dreamboard_1.1.4.deb
+Size: 10000504
+MD5sum: b67e6fa02f631e7d6f24ded93d0ca6ce
+SHA1: 5d975a6cf5c454381d3f1607036f7abe7f8e9bcc
+SHA256: 3f6beb5a5978f779c2d66f694cd7b89c5565cb2bb1bcc5faaff6d65d26aceb5e
+Section: !GSMVN-Apps
+Priority: extra
+Homepage: http://cydia.vn/
+Description: Advanced Theming Platform. Take control over SpringBoard!
+Author: Andrew Liu
+Depiction: http://cydia.gsm.vn/t1195/
+Icon: file:///Applications/DreamBoard.app/icon.png
+Name: DreamBoard
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.dslrcontroller
+Version: 0.11.0
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 341
+Depends: firmware (>= 7.0), gsc.ipad
+Filename: ./dslrcontroller_0.11.0.deb
+Size: 168912
+MD5sum: 01e0342338e1ee7fb9a6e8da5c721a1e
+SHA1: 515c25b598d8b90cf796e07ad726d15cd5271cd2
+SHA256: d920f4ee35b998791d338250224f26e79dca7ffa52b41723ddded2568cf7e50f
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: external monitor Canon EOS on iPad
+Author: Chainfire
+Depiction: http://cydia.gsm.vn/t4894/
+Icon: file:///Applications/DSLRController.app/icon-launcher.png
+Name: DSLRController
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.easymeasure
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Depends: gsmicon
+Filename: ./easymeasure_1.0.deb
+Size: 14094282
+MD5sum: b73830e17613ed00cc6f4c682eba8e49
+SHA1: 53c29fda1505a5637a86a4115f8aa26852fce14f
+SHA256: 4509a6710253e92061105acf64aa4d1b579ed28aea2edbe1b90d5111f081e371
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: EasyMeasure shows you the distance to objects seen through the camera lens
+Author: cujo30227
+Depiction: http://cydia.gsm.vn/t2857/
+Name: EasyMeasure
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.elert4
+Version: 4.2.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon, openssl, mobilesubstrate, com.intelliborn.intellishared (>= 4.7.1)
+Filename: ./elert_4.2.1.deb
+Size: 240482
+MD5sum: 78be416492a985754a7e954290f736d5
+SHA1: ccd00cb7c7a589b55d8f7ae2531081dd298a5e1b
+SHA256: 3badacd2e7b5234582df42a3ae3819d805caad64d760a4069d8faf5f5be76db2
+Section: !GSMVN-Apps
+Priority: standard
+Homepage: http://iphone.gsm.vn/
+Description: Shows a quick summary of new email no matter what App you're using on your phone.
+Author: Intelliborn
+Depiction: http://cydia.gsm.vn/t644/
+Icon: file:///Applications/Elert.app/icon.png
+Name: Elert
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.encyclopedia
+Version: 1.3
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Filename: ./Encyclopedia_1.3.deb
+Size: 142068
+MD5sum: 186539c7fa6091df1182ad3d25c53150
+SHA1: feaa14edb2460a13192b8ffba61da3fb38126c3e
+SHA256: 0a82e306c5cc14b3c5da588c45385c4bc8d661062c1280f54311fb98f3c13644
+Section: !GSMVN-Apps
+Description: Từ điển Wikipedia (tiếng Việt)
+Author: GSMVN Team <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t414/
+Icon: file:///Applications/Encyclopedia.app/icon.png
+Name: Bách Khoa Toàn Thư
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.fakelocation
+Version: 1.4-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon, mobilesubstrate (>= 0.9-1)
+Filename: ./FakeLocation_1.4-1.deb
+Size: 76970
+MD5sum: 6fb320062a195143f190b0855c60be74
+SHA1: f5cee5be1afd3466a2f5aa5900f48f0fd3db76d0
+SHA256: 21ce3c2614cc2674ec1c11a6aa27a5924fc0d70b38b86a2cfe1d3508819d7ff3
+Section: !GSMVN-Apps
+Priority: extra
+Homepage: http://iphone.gsm.vn/
+Description: Fake your location easily with this app.
+Author: Antonio Calatrava <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t628/
+Icon: file:///Applications/FakeLocation_FrontEnd.app/icon.png
+Name: FakeLocation
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.filza
+Version: 2.0.1-55k1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 15015
+Depends: firmware (>= 7.0), zip, unzip, gzip, unrar, p7zip
+Filename: ./filza_v2.0.1-55a.deb
+Size: 9362746
+MD5sum: 64f8de4696d5d56d52b566341b418999
+SHA1: 04f3d1fad9c8540eb55ecaf1915940e28f717cc2
+SHA256: b9d5c3b0243a26c359d749d9d56277a18172088a8c0f8bcaab0b5a9314fd1722
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: File Manager for iOS. Supports iOS 7+
+Author: TIGI Software
+Depiction: http://cydia.vn/depic/t5159/
+Icon: file:///Applications/Filza.app/Icon.png
+Name: Filza File Manager
+
+Package: vn.gsm.filza
+Version: 2.2.0-27
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 15015
+Depends: firmware (>= 7.0), zip, unzip, gzip, unrar, p7zip
+Filename: ./filza_2.2.0-27.deb
+Size: 9370194
+MD5sum: f0739e174569076bc96d7861cddc98ea
+SHA1: 98eac13da438d1d0d5e7d4a0fb9998aa7dffb42e
+SHA256: 0f78c8f12808ee18b060d00e38873995204521d67becd3fe59106250df0a6d13
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: File Manager for iOS. Supports iOS 7+
+Author: TIGI Software
+Depiction: http://cydia.vn/depic/t5159/
+Icon: file:///Applications/Filza.app/Icon.png
+Name: Filza File Manager
+
+Package: vn.gsm.findfile
+Version: 1.0-01
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon, firmware (>= 3.0)
+Filename: ./findfile_1.0-01.deb
+Size: 216548
+MD5sum: cb80d324dae9a65bb0d3a4b2ddde9ea1
+SHA1: 17bc2e9d2cb43c2531b5310d6acd1dd28530e793
+SHA256: 4efc96e285495c55d4c485fef87afd14462bfa9cb289143702f9daa147d27017
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: full-featured file manager & viewer
+Author: Niv Gutherz (nOvNiv)
+Depiction: http://cydia.gsm.vn/t740/
+Icon: file:///Applications/BlueFile.app/Icon.png
+Name: FindFile
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.fingergram
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Filename: ./fingergram_1.2.deb
+Size: 1386270
+MD5sum: cf91dfddb38d245d6da222568679631b
+SHA1: f290cdac7fde7b8eaedd0ee3f3760d24c83851d1
+SHA256: df09228967343463dd1e7e82fcc2d17c3c141c62b2fd4ca0bfd608b21944d7ce
+Section: !GSMVN-Apps
+Priority: extra
+Homepage: http://cydia.vn/
+Description: This easy-to-use app lets you quickly send a funny one-finger salute
+Author: fingergrams_inc <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t3546/
+Name: Fingergram
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.firewall
+Version: 2.53
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 1018
+Pre-Depends: firmware (>= 3.0)
+Depends: gsmicon, mobilesubstrate
+Filename: ./firewall_2.53.deb
+Size: 570906
+MD5sum: cdd783a7db91aca6304ce913e79baf54
+SHA1: e157fcbe856f1639f5e326f925a91cbb5bb4c22f
+SHA256: 08e08a55a6ec39a43f060ccd4b2298dcb865ccbc525c9f426919bd5ed1b6fd2c
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Intercepts outgoing connections and lets you decide what to do.
+Author: Yllier <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t507/
+Icon: file:///Applications/FirewallGUI.app/Icon.png
+Name: Firewall iP
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.fulldrop
+Version: 1.9
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Installed-Size: 566
+Depends: gsmicon, firmware (>= 4.0)
+Filename: ./fulldrop_1.9.deb
+Size: 431050
+MD5sum: afc657dd5438427f8d7b59602b57b95b
+SHA1: d3bfb8da7ba2f3e50eaa5aa9afd7e3002f521f31
+SHA256: bbb6cc88587717c3d560fb92a3ea0c13007270d9e7830c0c378b76385e8c9a04
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: FullDrop allows you to fully access your Dropbox account using your iPhone.
+Author: (H2CO3) <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t793/
+Icon: file:///Applications/FullDrop.app/Icon.png
+Name: FullDrop
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.groupsms
+Version: 2.5
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 210
+Depends: gsmicon
+Filename: ./groupsms_2.5.deb
+Size: 601882
+MD5sum: 97f909420fd394af6a6b33c7a6eb9b83
+SHA1: 759e8bab19d4dc476075cd074b9b32f4599fa96a
+SHA256: b75a1e8b9732727c637be5f6ebbf3d012e1400334b8d34f9a888f9b85e1a8990
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Send SMS to many peoples or Groups at one time with High efficiency.
+Author: trustmobi <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t1092/
+Icon: file:///Applications/GroupSMS.app/icon.png
+Name: GroupSMS
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.hanoimap
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Depends: gsmicon, firmware (>=3.0)
+Filename: ./hanoistreetmap_1.0.deb
+Size: 2566442
+MD5sum: d41225e07eeae7c12518baadead24d53
+SHA1: 5813c12c476acf9d72a767eee0b84de46ef3ee90
+SHA256: 657c8426882f67e3e8425069b713412d5e6d1b3df93b902ac4ab4b0f986e1184
+Section: !GSMVN-Appstore
+Homepage: http://iphone.gsm.vn/moreinfo/info.html
+Description: Bản đồ du lịch thủ đô Hà Nội!
+Depiction: http://iphone.gsm.vn/moreinfo/hanoi.php
+Icon: file:///Applications/Hanoi.app/Icon.png
+Name: Hà Nội StreetMap
+Sponsor: GSM.VN Forum <http://gsm.vn/forum/main/index.php?styleid=22>
+
+Package: vn.gsm.hiddensmslite40
+Version: v1.502-2
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: mobilesubstrate, libstatusbar, gsmicon
+Filename: ./hiddensms_4.0-1.502-2.deb
+Size: 744200
+MD5sum: 8f30fd2c2ba4010af7a8ea3991631a4d
+SHA1: 22947966043f1b2e6d5345db763a0bd32289dddb
+SHA256: 5ad33f985ae66faf23428429987a67272fe51ac161de1f0e4fd17198fb91f21f
+Section: !GSMVN-Tools
+Homepage: http://iphone.gsm.vn/
+Description: Protect your SMS. Version for iOS 4.0 only.
+Author: Kandox s.r.o.
+Depiction: http://cydia.gsm.vn/t744/
+Name: HiddenSMS Lite 4.0
+Sponsor: iPhone GSM.VN <http://gsm.vn/f389/>
+
+Package: vn.gsm.html-studio
+Version: 1.1-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Filename: ./html-studio_1.1-1.deb
+Size: 1230292
+MD5sum: 4e8c62a97cf89ed3e70ffdfc0cd0374d
+SHA1: b217a95716b30921d6989be28e85e6a0b7eec7e3
+SHA256: 8293fe1245f8846e6ee3fb53b49159612c6427b331ff0662cd2bfc7237b79ba3
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: HTML Studio web design software for the iOS platform provides a visual interface for making and editing websites
+Author: revblaze
+Depiction: http://cydia.gsm.vn/t2786/
+Name: HTML Studio
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.iDashboard
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <icontactiphone@gmail.com>
+Pre-Depends: firmware (>= 3.0)
+Depends: gsmicon
+Filename: ./iDashboard1.0.2.deb
+Size: 7252568
+MD5sum: 3d4020523c083e99e43e0c752d1a7945
+SHA1: 3b02b8eaf8554b76ef37fe053825ac87e8b164d1
+SHA256: b23050404a35c395da083bc894f2f41e80c7b64d0160546cb03f3a93d0b84aff
+Section: !GSMVN-Apps
+Homepage: http://wynd.webs.com/idashboard.html
+Description: Dashboard for your iPhone! Comes with clock, calendar, weather, and calculator widget. Also works on your Lockscreen (must activate in winterboard).
+Author: WyndWarrior
+Depiction: http://http://iphone.gsm.vn/moreinfo/idashboard.php
+Icon: file:///Applications/iDashboard.app/icon.png
+Name: iDashboard
+
+Package: vn.gsm.iatm
+Version: 1.2.0
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Depends: gsmicon, firmware (>=3.0)
+Filename: ./iATM_1.2.0.deb
+Size: 1202506
+MD5sum: 0e0bcb4037713569854fba7c1a59e1fa
+SHA1: 6681577412ded053be0ff15a35dc22ee710da1ea
+SHA256: f743b69d6e008a05f5f00be17d697b996ff215c1901f399738ed223fc3c44885
+Section: !GSMVN-Appstore
+Homepage: http://iphone.gsm.vn/moreinfo/info.html
+Description: Phần mềm tra cứu các điểm rút tiền từ hệ thống ATM của các ngân hàng!
+Depiction: http://iphone.gsm.vn/moreinfo/iatm.php
+Icon: file:///Applications/iATM.app/icon.png
+Name: iATM
+Sponsor: GSM.VN Forum <http://gsm.vn/forum/main/index.php?styleid=22>
+
+Package: vn.gsm.iatm20
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Conflicts: vn.gsm.iatm
+Replaces: vn.gsm.iatm
+Filename: ./iATM-2.0.deb
+Size: 1985642
+MD5sum: bd3ec00379879898401f9e0d0ad7f153
+SHA1: a91777d2784c2d3f5aa74d2b01aab2751f57ad4d
+SHA256: 1ce787674111b751e10da27fc2b342507870ab32b11e7e623846341cdd396cbc
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Tra cứu các điểm ATM của các ngân hàng! For iOS4!
+Author: PDAViet <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t343/
+Name: iATM 2.0
+
+Package: vn.gsm.ibirthdays
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Depends: gsmicon,mobilesubstrate (>= 0.9.2560-1)
+Filename: ./iBirthday.v2.0.deb
+Size: 183366
+MD5sum: 40ffc44d434097a1b5f18cacc2dfb72c
+SHA1: 5fecdfcf2e0f27fca02c43c79f9190db0ea3c9fc
+SHA256: 346785880a10673528bc8387d8c08989f4a4636ab57a018dee80e74bbe7326fc
+Section: !GSMVN-Apps
+Priority: optional
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ibirthdaysData
+Description: Giúp nhắc nhớ ngày sinh nhật của bạn bè trong Contact!
+Author: Daniel (hdsq2) <daniel@iblacklist.com.br>
+Depiction: http://iphone.gsm.vn/moreinfo/ibirthdays.php
+Icon: file:///Applications/iBirthday.app/icon.png
+Name: iBirthdays
+
+Package: vn.gsm.iblacklist
+Version: 7.0-5
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Pre-Depends: dpkg (>= 1.13.25-5)
+Depends: gsmicon, mobilesubstrate, shell-cmds, firmware(<< 4.0) | libstatusbar
+Filename: ./iblacklist_7.0-5.deb
+Size: 2489468
+MD5sum: 81d93f127d8df8bbc61bf90a97f2ab2d
+SHA1: 154ccc93a0ddf968a48a0015c13a88d5b6e19f0a
+SHA256: 059c5a23a717413e4f5723d84bf37aa91902a8ae7a00281627e6ae4f44f2890f
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: iBlacklist is the best firewall for iMessages, calls, facetime, SMS and MMS  available for the iDevices.
+Author: spektro and hdsq2 <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t2071/
+Icon: file:///Applications/iBlacklist.app/icon001.png
+Name: iBlacklist
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.ibluenova
+Version: 2.0.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Filename: ./ibluenova_2.0.1.deb
+Size: 581190
+MD5sum: 7210fbe165e7eacf8761e8ff5623e9b0
+SHA1: d4cd3dd17ca5b61a0c9fe714a949a4a3c3b1a939
+SHA256: 100fb5e49c39d62739c77f02a2fb5640a2d6bdda43b26c4433dc0ee783d21ddb
+Section: !GSMVN-Apps
+Homepage: http://www.ispazio.net/Info/ibluenova.html
+Description: iBlueNova, the world first application that enables the file transfer via Bluetooth on your iPhone! Take a look at MORE INFO before installing.
+Author: MeDevil <info@medevil.net>
+Depiction: http://iphone.gsm.vn/moreinfo/ibluenova.php
+Icon: file:///Applications/iBlueNova.app/Icon.png
+Name: iBlueNova
+
+Package: vn.gsm.ibooksios5
+Version: 1.3.2-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 1321
+Depends: gsmicon, firmware (>= 5.0)
+Filename: ./ibooksfix_1.3.2-1.deb
+Size: 13003492
+MD5sum: 43fb62e97621ac24dea7304fe0308764
+SHA1: ea7d67b98b1b3692e262c13ae2d612c3fc9b48c9
+SHA256: b3aecd5b852503b9c49a6fa62cc06355a930dd128a747fb8d0ac85bfdb3d6939
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: iBooks fixed for iOS 5 JailBreak.
+Author: Thieu.Bocap <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t2121/
+Icon: file:///Applications/iBooks.app/Icon-iPhone.png
+Name: iBooks for iOS 5
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.ibye
+Version: 3.0.1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: gsmicon, mobilesubstrate, sqlite3, syslogd | sbsettingssyslogd, apt7 (>= 0.7)
+Filename: ./ibye_3.0.1.deb
+Size: 1999056
+MD5sum: 477015873fc18cdf868c765b6ed93aa8
+SHA1: 11823b36fc9ee6a21a2ca6ae5b2fe1c7770d83b7
+SHA256: 4a1d7e253b9b336084f2d581a0ce47d327353d12d1d2993688214fc3cf732e02
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Backup and Restore your iDevice.
+Author: EvilPenguin <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t806/
+Icon: file:///Applications/iBye.app/Icon.png
+Name: iBye
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.icallbr
+Version: 3.5
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Installed-Size: 1122
+Depends: mobilesubstrate, gsmicon
+Filename: ./callclear_3.5.deb
+Size: 960218
+MD5sum: 8ddf741f0b4d46c114c6d5867daa29c4
+SHA1: f687e585a16cbe69b7fad27d1b3e1d952a461cbd
+SHA256: ca04e1b711b059467b3140d33c1b17515f3af7693bd66ed25bd4113aa2e7ecb7
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Clear any call from recent callhistory
+Author: DanieL (hdsq2) <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t114/
+Icon: file:///Applications/iCallBR.app/icon.png
+Name: CallClear
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.icallbr5
+Version: 5.1-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 895
+Depends: gsmicon, mobilesubstrate
+Conflicts: vn.gsm.icallbr, vn.gsm.icallbros3x
+Replaces: vn.gsm.icallbr, vn.gsm.icallbros3x
+Filename: ./icallbr_5.1_fix.deb
+Size: 678928
+MD5sum: 49e75c702048ceec0f094306d2753670
+SHA1: 62454a0b45459d5341ab9414e48d18997a265648
+SHA256: fd2a45a396ff8aa70f26937b026bed84c2db8e58cca21d68858b41719d8c21e4
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: iOS5 support. Clear any call from recent callhistory
+Author: DanieL (hdsq2) <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t2072/
+Icon: file:///Applications/iCallBR.app/icon.png
+Name: CallClear 5
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.icallbros3x
+Version: 3.2
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Installed-Size: 522
+Depends: mobilesubstrate, gsmicon, firmware (>= 3.0), firmware (<< 4.0)
+Conflicts: vn.gsm.icallbr-os4, vn.gsm.icallbr
+Replaces: vn.gsm.icallbr-os4
+Filename: ./icallbr_3.2.deb
+Size: 343476
+MD5sum: dbcabdc171c604f9359adad34a16b100
+SHA1: 17d38baf5a571e8c07a65275e28abf4331b1b9b2
+SHA256: 9e54b6d6ae0574ce071cd05bb148467f0ffc2987e123c8ba6f3445d856367350
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: The CallClear allows you to clear any call, one by one, from your recent calls history
+Author: DanieL (hdsq2) <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t1295/
+Icon: file:///Applications/iCallBR.app/icon.png
+Name: CallClear (OS3.x)
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.iclassic
+Version: 1.5
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Installed-Size: 532
+Depends: gsmicon
+Filename: ./iclassic_1.5.deb
+Size: 680928
+MD5sum: ba8174c8322b2c535f82ff6ed1484565
+SHA1: badba1f40f6ed8feb3392106a0362575b2651ae9
+SHA256: 6176d573f772e73cb2ee47e29739bb3f6ddce5c32a7f30ec966e2d41f77530e5
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Giả lập iPod chơi nhạc trên iPhone / iPod Touch!
+Author: Pelaez <me@epelaez.net>
+Depiction: http://cydia.gsm.vn/t603/
+Icon: file:///Applications/iClassic.app/Icon.png
+Name: iClassic
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.iconharvester
+Version: 2.0.2
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Installed-Size: 2228
+Depends: winterboard, unzip, unrar, gsmicon
+Filename: ./iconharvester_2.0.2.deb
+Size: 2281480
+MD5sum: e465698ea599415d2b7fa0565d44f61c
+SHA1: 07aef0e7c53b8fa65aa15816625fcd32ba153e13
+SHA256: d8eb9bf06a7ece46fc18654f91725450c8b6f78b78b6bd526716a15dfac45d25
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Install and customize themes with ease
+ Personalize your iPhone and iPod touch with incredible ease and speed. Never before has installing and customizing themes been this simple.
+Author: NanoTech <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t1375/
+Icon: file:///Applications/IconHarvester.app/Icon.png
+Name: IconHarvester
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.icontrolbits
+Version: 2.3.3
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Installed-Size: 3628
+Depends: gsmicon, firmware (>= 4.0)
+Filename: ./icontrolbits_2.3.3.deb
+Size: 2064132
+MD5sum: b312df758c0d8df9cdc0b71931010699
+SHA1: a8abda909cecb4f8e3bb3638aca12cea90e34b14
+SHA256: e7a297bbe0a104de51b05f471a371b79c29e61c01fbf81f75011fb7ff2d2be9f
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: remote control PC's Transmission client
+Author: Luka Hlastec
+Depiction: http://cydia.gsm.vn/t2865/
+Icon: file:///Applications/iControlBits.app/iControlBitsApp.png
+Name: iControlBits
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.idiscrete
+Version: 2.2-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 14023
+Depends: gsmicon, mobilesubstrate (>= 0.9.3228), firmware (>= 4.0), gsc.armv7
+Replaces: com.stubby5000.iDiscreteJB
+Filename: ./idiscrete_2.2-1.deb
+Size: 8185672
+MD5sum: 619ef59639b05dd4f7f5cf78b3ba8e40
+SHA1: a03136448fbabf10adbd8ebc92f980b7242ae48f
+SHA256: 968d493feabdbf5377789a3b4c856066810f922a328ed0eb1714da76268ba681
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: protect media files from curious eyes (images and video)
+Author: VoteQuimby, LLC <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t2732/
+Icon: file:///Applications/iDiscreteJB.app/Icon.png
+Name: iDiscrete JB
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.idiscretejb
+Version: 1.3.1-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Pre-Depends: firmware (>= 3.1)
+Depends: gsmicon, bash, coreutils, coreutils-bin, shell-cmds, uikittools
+Replaces: com.stubby5000.iDiscreteJB
+Filename: ./iDiscreteJB_1.3.1-1.deb
+Size: 13737228
+MD5sum: 81a07abff670f198fa25afdecd342649
+SHA1: 5ee320599d3a07546a61e07bb1289f99560c756e
+SHA256: d0205b3ba0daf542cb40bc5a4064ee046a91bac762687c76e74846a633000231
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: To securely store your private content (videos, images, et al.) on the iPhone, and do so in a 100% discreet way".
+Author: VoteQuimby, LLC <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t804/
+Icon: file:///Applications/iDiscreteJB.app/Icon.png
+Name: iDiscrete JB
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.ifile
+Version: 2.2.0-1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 20224
+Depends: file-cmds, zip, unzip, p7zip, gzip, bzip2, unrar, diskdev-cmds
+Filename: ./vn.gsm.ifile_2.2.0-1_iphoneos-arm.deb
+Size: 9735302
+MD5sum: 87c8e1732903a2e02d36ddd5dcf8c640
+SHA1: ffcd9ee58a0ac2556b3366991183b383fbf74115
+SHA256: d7fa7896f4b171b774a06cc9aac2308569b3aa036ac8799b0802c5cb959d8e5f
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: A File Manager and Viewer. iFile is a file manager runnning under user root. It allows fast navigation through the iPhone file system.
+Author: Carsten Heinelt <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t48/
+Name: iFile
+
+Package: vn.gsm.ifile
+Version: 2.2.0-1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 20224
+Depends: file-cmds, zip, unzip, p7zip, gzip, bzip2, unrar, diskdev-cmds
+Filename: ./ifile_2.2.0-1.deb
+Size: 9922518
+MD5sum: db8db12138425bce8df754279a1548ba
+SHA1: 59ddd75fbfaf7768498954d1daaa0b4a08ab054f
+SHA256: a5b65179d2a57638464092b0e8dfc99896306efa2c7cd11ad67d4108d97f05a3
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: A File Manager and Viewer. iFile is a file manager runnning under user root. It allows fast navigation through the iPhone file system.
+Author: Carsten Heinelt <repo@cydia.vn>
+Depiction: http://cydia.vn/depic/t48/
+Name: iFile
+
+Package: vn.gsm.igooglerpro
+Version: 1.1-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Installed-Size: 3491
+Filename: ./igooglerpro_1.1-1.deb
+Size: 2432818
+MD5sum: a74dbced7407944259ef8bec7871d340
+SHA1: c930e8441905d6c6d8d75034ea118a98d351723e
+SHA256: 0d674461caf999869ab311af367db4f98c6f74f8253b62bf208abf0ca3410856
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: ultimate quick access to google services
+Author: Suhaib Alfaqeeh <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t347/
+Icon: file:///Applications/iGoogler%20Pro.app/icon.png
+Name: iGoogler Pro
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.ilogmanager
+Version: 5.0
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 3277
+Depends: gsmicon, firmware(>= 3.0), mobilesubstrate
+Conflicts: com.iarrays.ilogmanagertrial
+Filename: ./ilogmanager_5.0.deb
+Size: 1117038
+MD5sum: 1bc23f919f5e278f19289c038094a49d
+SHA1: b7471cca493015244d8c89197216cde485d4a91a
+SHA256: 1dede72076ecb02aee6f8d8b237921bad7773be628a6dd477e71661f9596ad0b
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Manage history & delete call records.
+Author: IArrays <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t129/
+Icon: file:///Applications/CallLogPro.app/Icon.png
+Name: CallLogPro
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.ilogmanagerelite
+Version: 5.0-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 2021
+Depends: gsmicon, firmware(>= 3.0), mobilesubstrate
+Conflicts: com.iarrays.ilogmanagerelitetrial
+Filename: ./ilogmanagerelite_5.0-1.deb
+Size: 1392564
+MD5sum: c69f8cfd27a024a21b82322adf6a193c
+SHA1: 0ad27d2886e14866383d3f4924f2d1f8ae419cda
+SHA256: fb235d4f78947ecaadf9d613c73cf3d0c092ca9b5c30484493b13f2e2a2acf77
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Delete call records one by one or all.
+Author: IArrays
+Depiction: http://cydia.gsm.vn/t2084/
+Icon: file:///Applications/CallLog.app/Icon.png
+Name: CallLog
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.intellidial
+Version: 4.2.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: openssl, mobilesubstrate, gsmicon
+Filename: ./intellidial_4.2.1.deb
+Size: 213134
+MD5sum: afdb4ddcc00e569ec1eda6ee8d3447e8
+SHA1: 9c139b72a15ab797020200e677663bc879693e77
+SHA256: d418bc193911470438dcc44e3e89bcfb25a8897e11242dc3fd88198a7b396201
+Section: Productivity
+Priority: standard
+Homepage: http://iphone.gsm.vn/
+Description: View and dial your Favorite Contacts on your Lock Screen in Cover Flow or Tile Format!
+Author: Intelliborn
+Depiction: http://cydia.gsm.vn/t389/
+Icon: file:///Applications/IntelliDial.app/icon.png
+Name: IntelliDial
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.intelliscreen
+Version: 11:4.8.3
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon, openssl,mobilesubstrate,com.intelliborn.intellishared (>= 4.7.1), firmware (<< 4.0) | com.intelli.statusbaricons (>= 0.91)
+Conflicts: com.intelliborn.intelliscreennorock
+Replaces: com.intelliborn.intelliscreen
+Filename: ./intelliscreen_4.8.3.deb
+Size: 1135550
+MD5sum: 199acfabf7375fd29447cb04894fd875
+SHA1: 3d4428bede0a4e1982bca6584ff16a38828b7201
+SHA256: 8c0949ad18ab3fdea39aa9f54471daaeb5aa6ee34f229c08b70d8178cbe54a27
+Section: !GSMVN-Apps
+Priority: standard
+Homepage: http://iphone.gsm.vn/
+Description: Need to know where your next meeting is? Do you have any new email?
+Author: Intelliborn
+Depiction: http://cydia.gsm.vn/t38/
+Icon: file:///Applications/IntelliScreen.app/icon.png
+Name: IntelliScreen
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.iprotect
+Version: 7.0-5
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 594
+Depends: gsmicon, firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2), applist
+Filename: ./iprotect_7.0-5.deb
+Size: 196730
+MD5sum: d4e0adaf6d856ae7214a91fc2662bc13
+SHA1: 7709340c83f2124f5e55c0476da04bfd098e1ddc
+SHA256: dd8594737b723c41a08106f84b88421e1da3e2023d1ef67956f1dd425f5a9a2b
+Section: !CydiaVn-Apps
+Priority: optional
+Homepage: http://cydia.vn/
+Description: block apps with password/touchID/SIM control
+Author: Daniel (hdsq2) <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t392/
+Icon: file:///Library/PreferenceBundles/iprotectsettings.bundle/iprotectsettingsIcon@2x.png
+Name: iProtect
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.irealsms3
+Version: 3.0.0.0
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: mobilesubstrate, firmware (>= 3.0)
+Conflicts: vn.gsm.irealquicksms, com.spiritoflogic.irealsms, irealsms2, irealquicksms, com.spiritoflogic.irealsms2.rockyourphone, com.spiritoflogic.irealquicksms.rockyourphone
+Replaces: vn.gsm.irealquicksms, com.spiritoflogic.irealsms, irealsms2, irealquicksms, com.spiritoflogic.irealsms2.rockyourphone, com.spiritoflogic.irealquicksms.rockyourphone
+Filename: ./irealsms3.deb
+Size: 373146
+MD5sum: e95dd29bacca65b97549f2159d0bf3d8
+SHA1: f1d792278bc2880cb69497d68eb5a9ac8385f44b
+SHA256: d78d86394399981bbf4afa6333b99403710870905b74baf4fedb21e1111882a5
+Section: !GSMVN-Apps
+Homepage: http://www.irealsms.com/
+Description: Ứng dụng nhắn tin chuyên nghiệp phiên bản mới!
+Author: SpiritOfLogic <support@irealsms.com>
+Depiction: http://iphone.gsm.vn/moreinfo/irealsms3.php
+Icon: file:///Applications/iRealSMS.app/Icon.png
+Name: iRealSMS 3.0
+
+Package: vn.gsm.irepo
+Version: 1.3.1-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 2613
+Depends: gsmicon, bzip2
+Filename: ./irepo_1.3.1-1.deb
+Size: 1317448
+MD5sum: 019b76066271f0f4666d62df7154497b
+SHA1: 32b9262cbd2d50c4dbc0c60c213627859ae0b525
+SHA256: 48cec89f9d73ba4846b25886ee0147da787789beb655e02a00eb74c8a0477aaa
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: create & manage your own repo on device
+Author: Itay
+Depiction: http://cydia.gsm.vn/t1959/
+Icon: file:///Applications/iRepo.app/icon57.png
+Name: iRepo
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.irepocloud
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 3114
+Depends: firmware (>= 6.0)
+Filename: ./irepocloud_1.0.1.deb
+Size: 1389712
+MD5sum: 7363953a8d7943cdcca660a7328dc7d7
+SHA1: 136e585de8a96b7cb0c65149e3b74351e3104419
+SHA256: 02e1f0cabac925a83fdbb18032ed091c5910d1cfef32532ccfd76db172a09a4f
+Section: !GSMVN-Apps
+Priority: optional
+Homepage: http://cydia.vn/
+Description: create & host repo from your own device
+Author: Omar Calderon
+Depiction: http://cydia.gsm.vn/t4436/
+Icon: file:///Applications/iRepoCloud.app/icon.png
+Name: iRepoCloud
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.ischeduledsms
+Version: 2.0-f
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 174
+Depends: gsmicon, firmware(>= 4.0)
+Filename: ./ischeduledsms_2.0-f.deb
+Size: 90840
+MD5sum: 4b5668ba5d2deb50cfec6a5f6b465567
+SHA1: e859c7ec0b98d650e7fb4449d01aa74b2419596b
+SHA256: e627a698fdbdcef472a01d11fdf880207fa2c49a8552bed1d4d17a2aecfbdf09
+Section: !GSMVN-Apps
+Priority: optional
+Homepage: http://cydia.vn/
+Description: never forget or delay to send your texts
+Author: Kaveh Eshkofti <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t2073/
+Icon: file:///Applications/iScheduledSMS.app/Good57x57.png
+Name: iScheduledSMS
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.ischeduler
+Version: 1.3.8
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 1622
+Depends: gsmicon, firmware (>= 3.0), mobilesubstrate, com.understruction.openurl
+Replaces: com.mcleaner.atimetool, vn.gsm.atimetool
+Filename: ./ischeduler_1.3.8.deb
+Size: 935528
+MD5sum: 15371afe3b63eaeccd270ae8b3d42d79
+SHA1: d27c8ff79a2b031000fbcd26d22651e56b33f3d4
+SHA256: c2587c8fc415595b6e30f390891a59f753bd34e77eadbacf3a2aa0df15e58a88
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: automation tool, scheduler for your iPhone
+Author: niufenfen <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t72/
+Icon: file:///Applications/aTimeTool.app/icon.png
+Name: iScheduler
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.isendcontactpro
+Version: 3.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Depends: gsmicon
+Filename: ./isendcontactpro_3.1.deb
+Size: 75714
+MD5sum: 6a746885315e54154483d507a895d75d
+SHA1: da5f1c575b36f4a9347f37d41e89cfbb85a37bde
+SHA256: 581518aeeb65f61040e8d12ed5eda8c44e881bc2bf3aebeff9eedad8adb16aa1
+Section: !GSMVN-Apps
+Priority: extra
+Homepage: http://cydia.vn/
+Description: Easiest way to send contact information via SMS.
+Author: kaveh_eshkofti
+Depiction: http://cydia.gsm.vn/t2070/
+Icon: file:///Applications/iSendContact Pro.app/send.png
+Name: iSendContact Pro.
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339>
+
+Package: vn.gsm.ismart.dialer
+Version: 5.00
+Architecture: iphoneos-arm
+Maintainer: iSmartDialer
+Installed-Size: 1024
+Depends: gsmicon, mobilesubstrate
+Replaces: com.ismart.dialer
+Filename: ./dialer_5.00.deb
+Size: 2792032
+MD5sum: ff5f4e5cfc381dd52ea373ba149a5e10
+SHA1: af261bbcc7cfcee241aca584d15619e4b012b552
+SHA256: 5f459f2a62dd676e675abc7576aba4812d3aaf63b2de2cf47fbd27a616438b6a
+Section: !GSMVN-Apps
+Homepage: http://iSmartDialer.com
+Description: iSmart Dialer (Smart. Very Smart!)
+Author: iSmartDialer <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t401/
+Icon: file:///Applications/iSmartDialer.app/icon.png
+Name: iSmart Dialer
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.ispanks
+Version: 2.4
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: gsmicon
+Filename: ./ispanks_2.4.deb
+Size: 905078
+MD5sum: 94b1b3a933f6e67b01e8f101c8f5fb5c
+SHA1: d0317f3f47eed23874cd1af971cf34b1a469e0ce
+SHA256: e29a7ff98cb84323c00be986a0c4bb7199b4d1ce8b58f236fae68b0b3d783d84
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: iSpanks - 18+ Only iPhone/iPad free porn video streaming app
+Author: iRepo <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t364/
+Icon: file:///Applications/iSpanks.app/Icon.png
+Name: iSpanks
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.ispankshd
+Version: 1.0-09
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Depends: gsmicon
+Filename: ./ispankshd_1.0-09.deb
+Size: 1295346
+MD5sum: c03640e02f8261333173adb61b325d7e
+SHA1: 242ac58776462f06ead8ab5eeb354a91c7fa5b3f
+SHA256: 0940db1ec5bb5629cbb59e9905ccf6d37ca2fc2164fabe96baa198a7894d014f
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: iSpanksHD - 18+ Only iPhone/iPad free porn video streaming app
+Author: iSpanksHD
+Depiction: http://cydia.gsm.vn/t4246/
+Icon: file:///Applications/iSpanks.app/Icon.png
+Name: iSpanksHD
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.itracker
+Version: 3.5.7
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Depends: gsmicon, mobilesubstrate, firmware (>= 5.0)
+Filename: ./itracker_3.5.7.deb
+Size: 1993134
+MD5sum: 9dc0a355c67e0fcc0eee6e426c847477
+SHA1: 6585ddbe3018ce0bfbefd69f73943474def01513
+SHA256: abf1320676d72cd4285def5542639511e8ce8751ad2ab50c0abe62c1a65a8149
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: Help you to recover your iPhone in case you lose it. Get the phone number of the thief, track the GPS location of your iPhone in real-time.
+Author: sj99 <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t385/
+Icon: file:///Applications/iTracker.app/icon.png
+Name: iTracker
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.iwallpapers
+Version: 4.0
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Installed-Size: 2840
+Conflicts: com.appwill.iwallpapers
+Replaces: com.appwill.iwallpapers
+Filename: ./iwallpapers_4.0.deb
+Size: 1569364
+MD5sum: 19083e90f329926d08ee5bdaa53f348c
+SHA1: a2a289dd2e89e3157d9235c2e405e87c77688cb4
+SHA256: 7a313535e79ccd3925334753367ecc8e5c7c38d3895c9dbc0c5b5f1e397f0aac
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Một kho hình nền với hơn 100,000 hình để các bạn lựa chọn!
+Author: Appwill <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t669/
+Icon: file:///Applications/iWallpapers_Public.app/Icon_iWallpapers@2x.png
+Name: iWallpapers
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.iwank
+Version: 1.1b3
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Filename: ./iwankplusb1_1.1b3.deb
+Size: 823230
+MD5sum: fdd9cddf8987bf130f27578809f73fab
+SHA1: 717946dbb2e8de88e76d202da061c958589d36c6
+SHA256: 3124a134f875a01ae32a451784a55bd891d2d2ada375eb2ec81e4638bc9179ae
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: iWank+ sleeker and simpler 18+ iPhone/iPad/iPod application. teens, porn, girls, iwank, sex, adult video, streaming
+Author: iWank
+Depiction: http://cydia.gsm.vn/t2438/
+Icon: file:///Applications/iWank.app/Icon.png
+Name: iWank+
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.iweppro5
+Version: 5.0.3
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 2623
+Depends: gsmicon, firmware (>= 3.0)
+Filename: ./iweppro5_5.0.3.deb
+Size: 1705638
+MD5sum: b13891f2ae54a2f6bb23adf510cb1274
+SHA1: 7d2a4e8c0d24fe3c0a2c67d86fa1401dc71ba34a
+SHA256: 695400740bfbf5c877de0afe6c83912f9987e873826c901abe35acae780ddc8b
+Section: !GSMVN-Apps
+Homepage: http://cydia.vn/
+Description: WiFi security auditor application
+Author: Waz
+Depiction: http://cydia.gsm.vn/t2852/
+Icon: file:///Applications/iWep PRO 5.app/iWep-icono_2_57px.png
+Name: iWep Pro 5
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.kindle
+Version: 2.6-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Filename: ./kindle_2.6.1.deb
+Size: 4452310
+MD5sum: ae31006e69b63cc98671d0fdd6f4b3bd
+SHA1: 05dbeb0d260c28711506dfdcd1ec8efcb7d785f5
+SHA256: 86e426962a8c2eec9349886b925db0a2afe3f4325bedd84b44eb1caa2aded101
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Phần mềm đọc eBooks PRC tốt nhất trên iPhone!
+Author: Thieu.Bocap <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t399/
+Icon: Icon: file:///Applications/Kindle.app/Icon.png
+Name: Kindle
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
+Package: vn.gsm.klist
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Depends: gsmicon
+Filename: ./klist-2.0.deb
+Size: 487782
+MD5sum: d5dd980201467b07eac38171712f2329
+SHA1: 9a83ab69dd8cc28d7cc125923d8278035bf21974
+SHA256: 4fd676f3874f71f7fd7df9d4ff49ac1675200bca1696887e5709956d7fedfc58
+Section: !GSMVN-Appstore
+Description: Tra cứu danh sách bài hát Karaoke từ quyển 1 đến quyển 36 trên iPhone!
+Author: GSMVN Team <support@gsm.vn>
+Depiction: http://iphone.gsm.vn/moreinfo/klist.php
+Icon: file:///Applications/Klist.app/icon.png
+Name: Karaoke List
+Sponsr: GSMVN Team <support@gsm.vn>
+Website: http://iphone.gsm.vn/moreinfo/info.html
+
+Package: vn.gsm.mcleaner
+Version: 1.8.1
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Depends: gsmicon, mobilesubstrate (>= 0.9.2587-1)
+Filename: ./MCleaner1.8.1.deb
+Size: 409564
+MD5sum: b995332546f4817226961e524ac384f0
+SHA1: 60f80c5f7d091b01810ef281d510ad3f0efabf2c
+SHA256: 0ed47a99846257b8806ce2515e5a69944fdccc0a6100813bee832ffd33efc770
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/moreinfo/info.html
+Description: MCleaner là phần mềm chặn cuộc gọi, tin nhắn tuyệt vời. Phiên bạn chạy trên FW 2.x/3.0
+Author: MCleaner Team <iphone@mcleaner.com>
+Depiction: http://iphone.gsm.vn/moreinfo/macleaner.html
+Name: MCleaner
+
+Package: vn.gsm.mobiledashboard
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <icontactiphone@gmail.com>
+Installed-Size: 1814
+Depends: gsmicon, mobilesubstrate
+Filename: ./MobileDashboard_1.0.2.deb
+Size: 1145842
+MD5sum: 5b49fb06efdba9b921f230ab8acf6299
+SHA1: cc777c7e37a416e8bd6e2f1b376e9ce0ac2cb6a3
+SHA256: 8aa325efee1a91d4218493cfe53fbe4234284a6cf19b7de90f6f04fad60b67a1
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/moreinfo/info.php
+Description: Overlays Dashboard widgets on to your SpringBoard! Have sticky notes accessed with speed and ease from any point of the day, or add your favorite widgets to it and use them whenever you need.
+Author: Ryan <cooltech.ryan@gmail.com>
+Depiction: http://iphone.gsm.vn/moreinfo/mobiledashboard.php
+Icon: file:///Applications/CrazyDashboard.app/icon.png
+Name: MobileDashboard
+Sponsor: GSM.VN <http://gsm.vn/forum/main/?styleid=24>
+
+Package: vn.gsm.photoboothport
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Filename: ./PhotoBoothPort_2.0.deb
+Size: 233208
+MD5sum: 6f43754554486b1a9145ca972191586d
+SHA1: 1e045b5b7efe78b51239be886460ad9743d4aea4
+SHA256: bd648b73f6c505b8760e1b55574b22f33f6247b4921802cdfa6c049d5bcf8864
+Section: !CydiaVn-Apps
+Homepage: http://cydia.vn/
+Description: This a port of Photo Booth on your iPhone/ipod Touch running on iOS 7
+Author: Jailbreakstyle
+Depiction: http://cydia.gsm.vn/t4724/
+Name: Photo Booth for iPhone IOS 7
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.snapture
+Version: 3.0
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Depends: gsmicon, mobilesubstrate
+Filename: ./Snapture3.0.deb
+Size: 1407104
+MD5sum: 421b1cad27ffbfedd1ab50401644146a
+SHA1: 9a009c15348b979cb98b0403c82c4c745a99601c
+SHA256: 7cfbee81cd9ba551435f7c57a9251011a38cab6b7e4b061460946d2382a0f195
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/moreinfo/snapture3.0.html
+Description: Soft chụp hình chuyên nghiệp cho iPhone, hỗ trợ OS3.0. Cracked!
+Icon: file:///Applications/Snapture.app/icon.png
+Name: Snapture Cracked
+
+Package: vn.gsm.usbdrive
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon
+Filename: ./USBdrive_1.1.deb
+Size: 623534
+MD5sum: 417cee17d7d9848951bccf786e628326
+SHA1: 7bc957bdd2e6ee0a699e38f3fed232330d7501be
+SHA256: 4fa8d9e73703ed97a5f09e5c23628ca41d2819c1d4040eb4d0e2d8f962663bc9
+Section: !GSMVN-Apps
+Homepage: http://iphone.gsm.vn/
+Description: Giúp tạo phần vùng USB Mass Storage trên iPhone!
+Author: dmp <support@gsm.vn>
+Depiction: http://cydia.gsm.vn/t492/
+Icon: file:///Applications/CardExportUI.app/icon.png
+Name: USB Drive
+Sponsor: iPhone GSM.VN <http://gsm.vn/f339/>
+
